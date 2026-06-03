@@ -5,7 +5,6 @@
   <img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react&logoColor=white" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Node.js-18+-green?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License" />
 </p>
 
 ---
@@ -118,8 +117,4 @@ Kullanıcının sürekli aynı tarz içeriklere maruz kalmasını engellemek ama
 - **Kategori Dağıtımı:** Aynı kategoriye ait videoların peş peşe 2 kereden fazla görünmesi engellenerek akışa diğer kategorilerden videolar enjekte edilir.
 - **Tıklama Ağırlığı:** Kullanıcının `localStorage` üzerindeki tıklama/izleme verilerine göre ilgilendiği kategoriler ağırlıklandırılır ve akışın genel sıralaması buna göre dinamik olarak optimize edilir.
 
----
 
-## 📄 Lisans
-
-Bu proje [MIT Lisansı](LICENSE) kapsamında lisanslanmıştır. Serbestçe kopyalanabilir, değiştirilebilir ve dağıtılabilir.
